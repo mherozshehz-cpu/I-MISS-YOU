@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Someone Special ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            text-align: center;
+            font-family: Arial, sans-serif;
+            padding-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: white;
+        }
+
+        input {
+            padding: 10px;
+            font-size: 18px;
+            border-radius: 10px;
+            border: none;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            border-radius: 10px;
+            border: none;
+            background-color: white;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        #message {
+            margin-top: 30px;
+            font-size: 24px;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>I Miss You ❤️</h1>
+
+    <p style="color:white;">Type the secret word to unlock something cute 💌</p>
+
+    <input type="text" id="secretInput" placeholder="Enter secret word">
+    <br>
+    <button onclick="checkSecret()">Unlock</button>
+
+    <div id="message"></div>
+
+    <script>
+        function checkSecret() {
+            var input = document.getElementById("secretInput").value;
+            var correctWord = "forever";  // CHANGE THIS WORD
+
+            if (input.toLowerCase() === correctWord) {
+                document.getElementById("message").innerHTML =
+                "Awww 🥺❤️ Congratulations! You unlocked my heart forever. I miss you more than words can say 💕";
+            } else {
+                document.getElementById("message").innerHTML =
+                "Incorrect 😜 Try again, cutie.";
+            }
+        }
+    </script>
+
+</body>
+</html>
